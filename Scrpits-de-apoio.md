@@ -1,0 +1,1 @@
+Estes códigos servem como apoio aos devs.
